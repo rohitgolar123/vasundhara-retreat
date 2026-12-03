@@ -407,6 +407,10 @@ def tadoba():
           <li>Chandrapur to Moharli: about 25 km</li>
         </ul>
         <p>Need a cab from Nagpur? Tell us when you enquire and we'll help you arrange it.</p>
+        <div class="map-embed">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3744.6197981113714!2d79.3317919752341!3d20.19154988125665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd32d9e1880edb5%3A0x2480130e86b185b6!2sVasundhara%20Retreat%20Moharli!5e0!3m2!1sen!2sin!4v1796295921052!5m2!1sen!2sin" title="Google Map: Vasundhara Retreat, Moharli, Tadoba" width="600" height="450" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p><a class="text-link" href="https://maps.google.com/?cid=2630123135494620598" rel="noopener" target="_blank">Open in Google Maps for directions →</a></p>
       </div>
       <div class="prose">
         <h2>Safaris from Moharli</h2>
