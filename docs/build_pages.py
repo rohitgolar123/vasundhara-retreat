@@ -97,7 +97,12 @@ def page_hero(crumbs, h1, lead, image=None, ctas=True, stay=""):
     crumb_html = " <span aria-hidden=\"true\">/</span> ".join(
         f'<a href="{href}">{escape(name)}</a>' if href else f'<span aria-current="page">{escape(name)}</span>'
         for name, href in crumbs)
-    art = f'\n      <div class="page-hero-art" style="background-image: url(\'{image}\')"></div>' if image else ""
+    if image:
+        ss = ("assets/images/hero-forest-mobile.webp 799w, assets/images/hero-forest.webp 1672w" if image.endswith("hero-forest.webp")
+              else f"{image.replace('-1200.webp', '-600.webp')} 600w, {image} 1200w")
+        art = f'\n      <div class="page-hero-art"><img src="{image}" srcset="{ss}" sizes="100vw" alt="" width="1200" height="675" fetchpriority="high" decoding="async"></div>'
+    else:
+        art = ""
     style = ""
     cls = "page-hero" + ("" if image else " page-hero-plain")
     q = f"?stay={stay}" if stay else ""

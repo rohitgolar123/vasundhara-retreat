@@ -128,6 +128,7 @@ a { color: inherit; }
 .gateway h2 { margin-block: 1.4rem 1.6rem; font-size: clamp(2rem, 3.4vw, 3.15rem); }
 .gateway-copy p { color: var(--body); max-width: 23rem; font-size: clamp(1.0625rem, 1.5vw, 1.35rem); }
 .map-note { margin-block-start: 1rem; font-size: .8125rem; }
+.map-caption { position: sticky; left: 0; margin-block-start: .35rem; font-size: .75rem; line-height: 1.4; color: var(--body); }
 .swipe-hint { display: none; margin-block-start: .5rem; font-size: .8125rem; font-weight: 600; color: var(--rust-ink); }
 .map-figure { margin-inline: clamp(-4rem, -3vw, 0rem) clamp(-4rem, -3vw, 0rem); }
 .map { display: block; width: 100%; height: auto; overflow: visible; font-family: var(--sans); }
@@ -223,7 +224,8 @@ main > .wrap, main > section.wrap { margin-block: clamp(2.5rem, 5vw, 4rem); }
   min-height: clamp(26rem, 44vw, 34rem); display: flex; align-items: center;
   background: var(--ink);
 }
-.page-hero-art { position: absolute; inset: 0; z-index: -2; background: #1d4a26 center / cover no-repeat; }
+.page-hero-art { position: absolute; inset: 0; z-index: -2; background: #1d4a26; overflow: hidden; }
+.page-hero-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .page-hero::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(90deg, #0d2a17e0 0%, #0d2a17a6 45%, #0d2a1740 80%), linear-gradient(#0d2a1799, #0d2a1700 30%);
@@ -433,6 +435,7 @@ tfoot th, tfoot td { font-weight: 700; color: var(--ink); border-bottom: 0; }
     overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin;
   }
   .map { width: 620px; max-width: none; }
+  .map-caption { width: calc(100vw - 10vw); }
   .swipe-hint { display: block; }
   .gallery { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .gallery figure:first-child { grid-column: span 2; grid-row: auto; aspect-ratio: 4 / 3; }
@@ -440,6 +443,8 @@ tfoot th, tfoot td { font-weight: 700; color: var(--ink); border-bottom: 0; }
   .retreat-list-2 { grid-template-columns: minmax(0, 1fr); }
   .call-fab span { display: none; }
   .footer-links { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .footer-links ul { gap: 0; }
+  .footer-links a { display: inline-block; padding-block: .6rem; }
   .table-wrap table, .table-wrap tbody, .table-wrap tfoot, .table-wrap tr { display: block; width: 100%; }
   .table-wrap thead { display: none; }
   .table-wrap tr { padding-block: .8rem; border-bottom: 1px solid #dcdac6; }
