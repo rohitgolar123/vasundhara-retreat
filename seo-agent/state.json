@@ -1,0 +1,133 @@
+{
+ "site_url": "https://vasundhararetreat.in",
+ "blog_interval_days": 15,
+ "last_blog_post": "2026-12-03",
+ "published": [
+  {
+   "slug": "what-to-carry-on-a-jungle-safari",
+   "date": "2026-12-03"
+  },
+  {
+   "slug": "family-jungle-holidays-near-nagpur",
+   "date": "2026-12-03"
+  },
+  {
+   "slug": "pench-and-the-jungle-book",
+   "date": "2026-12-03"
+  }
+ ],
+ "queue": [
+  {
+   "slug": "wildlife-photography-guide-tadoba",
+   "title": "Wildlife Photography Guide to Tadoba",
+   "audience": "Photographers"
+  },
+  {
+   "slug": "birds-of-tadoba",
+   "title": "Birds You Can Spot in Tadoba",
+   "audience": "Birders"
+  },
+  {
+   "slug": "how-to-read-a-tadoba-safari-permit",
+   "title": "How to Read a Tadoba Safari Permit",
+   "audience": "First-timers"
+  },
+  {
+   "slug": "mumbai-to-tadoba-via-nagpur",
+   "title": "Mumbai to Tadoba via Nagpur: Planning Your Trip",
+   "audience": "Mumbai travellers"
+  },
+  {
+   "slug": "hyderabad-to-tadoba-long-weekend",
+   "title": "Hyderabad to Tadoba for a Long Weekend",
+   "audience": "Hyderabad travellers"
+  },
+  {
+   "slug": "pune-to-pench-via-nagpur",
+   "title": "Pune to Pench Maharashtra via Nagpur",
+   "audience": "Pune travellers"
+  },
+  {
+   "slug": "group-safari-accommodation-guide",
+   "title": "How to Choose Accommodation for a Group Safari",
+   "audience": "Groups & friends"
+  },
+  {
+   "slug": "village-homestay-experience-tadoba",
+   "title": "A Village Homestay Experience Near Tadoba",
+   "audience": "Slow travellers"
+  },
+  {
+   "slug": "summer-safari-tadoba",
+   "title": "Planning a Summer Safari in Tadoba",
+   "audience": "Summer visitors"
+  },
+  {
+   "slug": "winter-wildlife-stay-pench",
+   "title": "Planning a Winter Wildlife Stay in Pench",
+   "audience": "Winter visitors"
+  },
+  {
+   "slug": "responsible-wildlife-viewing",
+   "title": "Responsible Wildlife Viewing in Tadoba and Pench",
+   "audience": "All"
+  },
+  {
+   "slug": "sloth-bears-on-safari",
+   "title": "Learning About Sloth Bears on Safari",
+   "audience": "Nature lovers"
+  },
+  {
+   "slug": "dholes-of-central-india",
+   "title": "Dholes: The Wild Dogs of Central Indian Forests",
+   "audience": "Nature lovers"
+  },
+  {
+   "slug": "tadoba-lake-and-telia-lake",
+   "title": "Tadoba Lake and Telia Lake in the Reserve Landscape",
+   "audience": "Nature lovers"
+  },
+  {
+   "slug": "project-tiger-maharashtra",
+   "title": "Project Tiger and Conservation in Maharashtra",
+   "audience": "Students & schools"
+  },
+  {
+   "slug": "diwali-wildlife-holiday",
+   "title": "Planning a Diwali Wildlife Holiday in Tadoba or Pench",
+   "audience": "Festive travellers"
+  },
+  {
+   "slug": "christmas-new-year-jungle-stay",
+   "title": "Choosing a Christmas or New Year Jungle Stay",
+   "audience": "Festive travellers"
+  },
+  {
+   "slug": "school-holiday-wildlife-trips",
+   "title": "School-Holiday Wildlife Trips for Families",
+   "audience": "Families"
+  },
+  {
+   "slug": "teak-and-bamboo-forests",
+   "title": "Teak and Bamboo: Reading the Central Indian Forest",
+   "audience": "Nature lovers"
+  },
+  {
+   "slug": "first-safari-in-maharashtra",
+   "title": "Choosing Your First Safari in Maharashtra",
+   "audience": "First-timers"
+  }
+ ],
+ "last_weekly_audit": "2026-12-03",
+ "log": [
+  {
+   "date": "2026-12-03",
+   "action": "Agent set up. Blog launched with 3 posts."
+  },
+  {
+   "date": "2026-12-03",
+   "note": "Moved agent into the GitHub repo; site live via GitHub Pages."
+  }
+ ],
+ "repo": "rohitgolar123/vasundhara-retreat"
+}

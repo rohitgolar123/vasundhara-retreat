@@ -54,7 +54,7 @@ Plain HTML, CSS, JavaScript and SVG with no build step. Fonts are self-hosted, s
 
 ## SEO, AEO & GEO rules (from the private SEO brief, applied 3 Dec 2026)
 
-- Direct contact everywhere: Pramod Bhoyar, **+91 90215 61612** (tel:+919021561612, wa.me/919021561612), contact@vasundhararetreat.com. The old number 98222 38151 must not reappear.
+- Direct contact everywhere: Pramod Bhoyar, **+91 90215 61612** (tel:+919021561612, wa.me/919021561612), contact@vasundhararetreat.com. Never use any other phone number.
 - Official gate names: "Pangdi Aswal Chuha Buffer Gate"; Moharli (alias Mohurli); Pangdi (alias Pangadi); Khursapar (alias Khursapur); Sillari (alias Sillary). Mention aliases once in answers or FAQs, never as keyword stuffing.
 - Tadoba zones and gates follow the official list on mytadoba.mahaforest.gov.in/touristhub-wildlifesafaris. Pench Maharashtra has eight entries (Khursapar, Sillari, Chorbahuli, Kolitmara, Khubala, Surewani, Banera, Maudi); link penchtigerreserve.maharashtra.gov.in.
 - Every property, hub and the About page opens with a one-paragraph "quick answer" (`.quick-answer`): named property, reserve, state, gate relationship, distance. Keep it factual and consistent with JSON-LD.
@@ -67,8 +67,8 @@ Plain HTML, CSS, JavaScript and SVG with no build step. Fonts are self-hosted, s
 ## Blog and SEO agent
 
 - Blog index `blog.html` ("Jungle Journal") and posts `blog-<slug>.html` (generator: `docs/build_blog.py`). "Blog" is in the main menu and footer.
-- A scheduled SEO agent works on the live artifact copy of the site. Its rules, queue and log live in the private `seo-agent/` files of the Claude artifact (not in this public repo). It runs a daily news and facts watch, writes one blog post every 15 days and does a weekly technical audit. It edits content and metadata only. `/seo-agent/` is disallowed in robots.txt.
-- If you edit the site locally, re-upload changed files to the artifact (or vice versa) so the agent and the deployed site stay in sync.
+- A scheduled SEO agent works directly on this repo and pushes to `main` (GitHub Pages deploys it). Its rules are in `seo-agent/PLAYBOOK.md` and its queue and log in `seo-agent/state.json`. It runs a daily news and facts watch, writes one blog post every 15 days and does a weekly technical audit. It edits content and metadata only. `/seo-agent/` is disallowed in robots.txt.
+- If you edit the site yourself, pull first and push to `main`, so you and the agent don't overwrite each other.
 
 ## Missing assets (drop in, no code change needed)
 
