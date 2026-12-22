@@ -863,7 +863,7 @@ def about():
 def dest_hub(kind):
     if kind == "tadoba":
         path, h1 = "tadoba-maharashtra.html", "Discover Tadoba in Maharashtra"
-        title = "Tadoba Resorts, Jungle Safari &amp; Accommodation | Vasundhara".replace("&amp;", "&")
+        title = "Tadoba Tiger Reserve Travel Guide | Vasundhara Retreat"
         desc = "Explore Tadoba-Andhari Tiger Reserve in Chandrapur, Maharashtra: safari gates by zone, where to stay near Moharli and Pangdi, how to reach from Nagpur, seasons and wildlife."
         lead = "Maharashtra's oldest tiger reserve: compare safari gates and find a stay near Moharli or Pangdi."
         ans = "<strong>Tadoba-Andhari Tiger Reserve</strong> is in Chandrapur district, Maharashtra, about 140 km from Nagpur. To stay near the gates, choose <a href=\"vasundhara-retreat-tadoba.html\">Vasundhara Retreat Tadoba</a>, about 50 m from Moharli Core Gate, or <a href=\"pangdi-homestay-tadoba.html\">Pangdi Homestay</a>, about 100 m from Pangdi Core and Pangdi Aswal Chuha Buffer gates. Safari permits are issued on <a href=\"https://mytadoba.mahaforest.gov.in/\" rel=\"noopener\">mytadoba.mahaforest.gov.in</a>."
